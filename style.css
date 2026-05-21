@@ -1,0 +1,25 @@
+.list{
+    /* display: flex;
+    flex-wrap: wrap; */
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+    list-style: none;
+    margin: 0 auto;
+    padding: 0;
+    width: 800px;
+    outline: 1px solid red;
+
+}
+
+img{
+    display: block;
+    width: 100%;
+}
+
+
+.look-element{
+    width: 100px;
+    height: 2px;
+    background-color: red;
+}
